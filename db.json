@@ -1,0 +1,109 @@
+{
+  "product": [
+    {
+      "id": "1",
+      "name": "海苔洋芋片",
+      "price": 35,
+      "num": 25,
+      "category": "零食",
+      "remark": "60g"
+    },
+    {
+      "id": "2",
+      "name": "鮮乳",
+      "price": 42,
+      "num": 6,
+      "category": "乳製品",
+      "remark": "400ml"
+    },
+    {
+      "id": "3",
+      "name": "無糖綠茶",
+      "price": 25,
+      "num": 0,
+      "category": "飲料",
+      "remark": "600ml"
+    },
+    {
+      "id": "4",
+      "name": "巧克力餅乾",
+      "price": 39,
+      "num": 18,
+      "category": "零食",
+      "remark": "12片裝"
+    },
+    {
+      "id": "5",
+      "name": "原味優格",
+      "price": 45,
+      "num": 10,
+      "category": "乳製品",
+      "remark": "180g"
+    },
+    {
+      "id": "6",
+      "name": "柳橙汁",
+      "price": 49,
+      "num": 20,
+      "category": "飲料",
+      "remark": "300ml"
+    },
+    {
+      "id": "7",
+      "name": "蘇打餅乾",
+      "price": 29,
+      "num": 8,
+      "category": "零食",
+      "remark": "6包裝"
+    },
+    {
+      "id": "8",
+      "name": "起司片",
+      "price": 89,
+      "num": 12,
+      "category": "乳製品",
+      "remark": "6片裝"
+    },
+    {
+      "id": "9",
+      "name": "氣泡水",
+      "price": 32,
+      "num": 30,
+      "category": "飲料",
+      "remark": "500ml"
+    },
+    {
+      "id": "10",
+      "name": "米果",
+      "price": 55,
+      "num": 0,
+      "category": "零食",
+      "remark": "100g"
+    },
+    {
+      "id": "11",
+      "name": "優酪乳",
+      "price": 38,
+      "num": 15,
+      "category": "乳製品",
+      "remark": "300ml"
+    },
+    {
+      "id": "12",
+      "name": "烏龍茶",
+      "price": 29,
+      "num": 34,
+      "category": "飲料",
+      "remark": "600ml"
+    },
+    {
+      "name": "點心麵",
+      "category": "零食",
+      "price": 12,
+      "num": 75,
+      "remark": "好好吃",
+      "id": "vrMN9ZrhgOg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
